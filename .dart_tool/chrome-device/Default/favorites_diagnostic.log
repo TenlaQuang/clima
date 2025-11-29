@@ -1,0 +1,22 @@
+2025-11-29 16:03:52.605: [INFO] VisibilityChanged: 0
+2025-11-29 16:03:52.654: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2025-11-29 16:03:52.655: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2025-11-29 16:03:52.656: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2025-11-29 16:03:52.657: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2025-11-29 16:03:52.658: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2025-11-29 16:03:52.658: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2025-11-29 16:03:52.659: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2025-11-29 16:03:52.660: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2025-11-29 16:03:52.660: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2025-11-29 16:03:52.661: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2025-11-29 16:03:52.661: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2025-11-29 16:03:52.666: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2025-11-29 16:03:52.666: [INFO] OnDoneLoading sync enabled: 0
+2025-11-29 16:03:52.710: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2025-11-29 16:03:52.797: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2025-11-29 16:03:52.799: [INFO] Primary account changed.
+2025-11-29 16:03:52.799: [INFO] OnPrimaryAccountChanged PrimaryAccountChangeEvent::Type::kSet
+2025-11-29 16:03:52.802: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2025-11-29 16:03:52.848: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2025-11-29 16:04:06.953: [INFO] BookmarkNodeAdded, ABU: 0
+2025-11-29 16:04:07.451: [INFO] Sync initialization duration: 14358ms
